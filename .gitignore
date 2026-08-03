@@ -1,0 +1,14 @@
+# macOS system junk files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment files that might contain local access keys
+.env
+*.pem
+*.json
